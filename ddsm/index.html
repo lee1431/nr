@@ -10,12 +10,23 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9382191250873184" crossorigin="anonymous"></script>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4fbf9;color:#243341;font:16px/1.75 system-ui,sans-serif}main,header,footer{max-width:760px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;font-size:14px}a{color:#087f8c}h1{font-size:clamp(32px,7vw,54px);line-height:1.15;letter-spacing:-.04em;margin:12px 0}h2{font-size:22px;margin:0 0 12px}section{padding:24px 0;border-top:1px solid #d6e4df}pre{overflow:auto;white-space:pre-wrap;background:#fff;border:1px solid #d6e4df;border-radius:12px;padding:18px;font-size:14px}li{margin:6px 0}.hero{border:0;padding-top:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}.actions a{border:1px solid #087f8c;border-radius:8px;padding:10px 16px;text-decoration:none;font-weight:600}.actions a:first-child{color:white;background:#087f8c}.note,footer{font-size:13px;color:#52645d}footer{border-top:1px solid #d6e4df}
+
+.stance-promo{margin:0 0 26px}
+.stance-promo-label{display:block;color:#52645d;font-size:11px;margin-bottom:5px}
+.stance-promo-link{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 24px;border-radius:10px;background:#101010;color:#f5f5f3;text-decoration:none;border:1px solid #303030;word-break:keep-all}
+.stance-promo-brand{display:block;font-size:24px;font-weight:850;letter-spacing:.12em;line-height:1.2}
+.stance-promo-copy{display:block;font-size:14px;margin-top:5px;color:#d5d5d5}
+.stance-promo-detail{display:block;font-size:11px;color:#aaa;margin-top:3px}
+.stance-promo-cta{flex-shrink:0;font-size:12px;font-weight:700;border-bottom:1px solid #888}
+.stance-promo-link:hover{background:#242424}.stance-promo-link:focus-visible{outline:3px solid #087f8c;outline-offset:3px}
+@media(max-width:480px){.stance-promo-link{padding:16px;gap:12px}.stance-promo-brand{font-size:20px}.stance-promo-copy{font-size:13px}.stance-promo-cta{font-size:11px}}
 </style>
 </head>
 <body>
 <header><a href="https://yame.store/">YAME.STORE</a><span>Daily · Scan · Delivery</span></header>
 <main>
 <section class="hero"><small>스마트폰으로 운영하는 배송센터 서버</small><h1>DDSM</h1><p>택배센터의 원본 엑셀과 현장의 운송장 스캔을 연결하는 배송 관리 시스템입니다. 별도의 고가 서버 없이 안드로이드 스마트폰을 백엔드로 활용하고, 관리자와 기사는 각자의 브라우저에서 접속합니다.</p><div class="actions"><a href="https://llsshh.com/ddsm/">기사 화면</a><a href="https://llsshh.com/ddsm/admin/">관리자 화면</a><a href="https://github.com/lee1431/stance/tree/main/ddsm">GitHub 소스코드</a></div></section>
+<aside class="stance-promo" aria-label="스탕스 자체 광고"><small class="stance-promo-label">자체 광고</small><a class="stance-promo-link" href="https://llsshh.com/"><span><strong class="stance-promo-brand">STANCE.</strong><span class="stance-promo-copy">최소의 비용으로, 최대의 효율을.</span><span class="stance-promo-detail">오픈소스 기반 소프트웨어 솔루션</span></span><span class="stance-promo-cta">홈페이지 ↗</span></a></aside>
 <section><h2>어떤 문제를 해결하나요?</h2><p>배송 원본을 날짜별로 등록하고 실제 차량에 실을 물건의 운송장만 스캔합니다. 주소가 없거나 상호명만 들어오는 물량은 관리자가 확인하고 정기배송 고객 주소록에 등록하여 다음 배송에 활용할 수 있습니다.</p><p>기사는 회차별로 물량을 분류하고 지도에서 방문 순서를 지정합니다. 배송 후 사진을 남기고 완료 처리하며, 관리자는 배송현황에서 작업 내역을 확인합니다.</p></section>
 <section><h2>시스템 구조</h2><pre>관리자 PC / 기사 스마트폰
   ├─ GitHub Pages: 웹 화면 다운로드
